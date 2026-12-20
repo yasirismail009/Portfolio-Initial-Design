@@ -24,7 +24,7 @@ function Counter({ to, suffix = "" }) {
   return <span ref={ref}>0{suffix}</span>;
 }
 
-const SKILL_ROW = ["LangGraph", "✦", "MCP servers", "✦", "RAG", "✦", "Ollama", "✦", "vLLM", "✦", "Qwen", "✦", "FastAPI", "✦", "Next.js", "✦", "Evals", "✦"];
+const SKILL_ROW = ["Agent orchestration", "✦", "Agent harness", "✦", "MCP servers", "✦", "RAG", "✦", "vLLM", "✦", "Fine-tuning", "✦", "Computer vision", "✦", "Evals", "✦"];
 
 /** Two marquee rows moving in opposite directions that skew with scroll velocity. */
 function VelocityMarquee() {

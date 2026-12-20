@@ -5,20 +5,20 @@ import ParticleMorph from "./ParticleMorph";
 import { profile } from "../data/profile";
 
 const PHASES = [
-  { word: "AI agents.", shape: "Neural sphere" },
-  { word: "self-hosted LLMs.", shape: "Token galaxy" },
-  { word: "RAG pipelines.", shape: "Retrieval helix" },
-  { word: "MCP servers.", shape: "Tool lattice" },
-  { word: "production AI.", shape: "Production loop" },
+  { word: "agent orchestration.", shape: "Neural sphere" },
+  { word: "agent harnesses.", shape: "Token galaxy" },
+  { word: "vLLM inference.", shape: "Retrieval helix" },
+  { word: "fine-tuned models.", shape: "Tool lattice" },
+  { word: "vision models.", shape: "Production loop" },
 ];
 const GLYPHS = "!<>-_\\/[]{}—=+*^?#01ABCDEFXYZ";
 const CHIPS = [
-  { t: "LangGraph", x: "62%", y: "16%", d: 1.4 },
-  { t: "MCP servers", x: "86%", y: "26%", d: 0.8 },
-  { t: "Ollama · vLLM", x: "90%", y: "62%", d: 1.2 },
-  { t: "RAG", x: "56%", y: "78%", d: 1.6 },
+  { t: "LangGraph · MCP", x: "62%", y: "16%", d: 1.4 },
+  { t: "Agent harness", x: "86%", y: "26%", d: 0.8 },
+  { t: "vLLM · Ollama", x: "90%", y: "62%", d: 1.2 },
+  { t: "Fine-tuning", x: "56%", y: "78%", d: 1.6 },
   { t: "Qwen · Llama · OpenAI", x: "86%", y: "46%", d: 0.9 },
-  { t: "FastAPI · Next.js", x: "64%", y: "64%", d: 0.6 },
+  { t: "Computer vision", x: "64%", y: "64%", d: 0.6 },
 ];
 const FIRST = "Muhammad", LAST = "Yasir";
 
@@ -122,8 +122,8 @@ export default function HeroSection() {
           <span className="caret" />
         </div>
         <p className="hero2-sub">
-          7+ years in software engineering, and since 2023 focused on multi-agent LLM systems: LangGraph
-          supervisors, MCP tool servers, RAG over enterprise documents and self-hosted LLMs for confidential data.
+          7+ years in software engineering, and since 2023 focused on multi-agent LLM systems: agent orchestration
+          and harnesses, MCP tool servers, RAG, self-hosted LLMs on vLLM, fine-tuning and computer vision.
         </p>
         <div className="hero-cta">
           <a className="btn btn-primary magnetic" href="#contact">Work with me →</a>

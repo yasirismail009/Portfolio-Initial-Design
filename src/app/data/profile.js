@@ -12,6 +12,7 @@ export const profile = {
   linkedin: "https://www.linkedin.com/in/muhammad-yasir-ismail-b77682250/",
   github: "https://github.com/yasirismail009",
   kampalo: "https://kampalo.com/",
+  terrasky: "https://www.terraskyai.com/",
   cv: "/Muhammad-Yasir-Ismail-CV.pdf",
 };
 
