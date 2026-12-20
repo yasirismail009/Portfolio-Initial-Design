@@ -1,23 +1,31 @@
-import NavigationBar from "./components/NavigationBar";
-import Hero from "./components/Hero";
-import Services from "./components/Services";
-import Experience from "./components/Experience";
-import Portfolio from "./components/Portfolio";
-import PricingTable from "./components/PricingTable";
-import Contact from "./components/Contact";
-import Testimonials from "./components/Testimonials";
-import Blog from "./components/Blog";
-import FAQ from "./components/FAQ";
-import Footer from "./components/Footer";
+import HeroSection from "./components/HeroSection";
+import StatsSection from "./components/StatsSection";
+import AgentSection from "./components/AgentSection";
+import ExperienceSection from "./components/ExperienceSection";
+import AIShowcase from "./components/AIShowcase";
+import ProcessSection from "./components/ProcessSection";
+import InsightsSection from "./components/InsightsSection";
+import AskMeSection from "./components/AskMeSection";
+import ProductsSection from "./components/ProductsSection";
+import SkillsSection from "./components/SkillsSection";
+import ProjectsSection from "./components/ProjectsSection";
+import ContactSection from "./components/ContactSection";
 
 export default function Home() {
   return (
-    <div className="flex flex-col min-h-screen px-12">
-      <Hero />
-      <Services />
-      <Portfolio />
-      <Experience />
-      <Contact />
-    </div>
+    <main style={{ position: "relative", zIndex: 1 }}>
+      <HeroSection />
+      <StatsSection />
+      <AgentSection />
+      <ExperienceSection />
+      <AIShowcase />
+      <ProcessSection />
+      <InsightsSection />
+      <ProductsSection />
+      <AskMeSection />
+      <SkillsSection />
+      <ProjectsSection />
+      <ContactSection />
+    </main>
   );
 }

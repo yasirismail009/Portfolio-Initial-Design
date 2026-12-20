@@ -486,10 +486,6 @@ export const caseStudies = [
       image: "/case-studies/Ecomerace.png",
       detail_images: [
         "/case-studies/Ecomerace.png",
-        "/case-studies/Ecomerace-1.png",
-        "/case-studies/Ecomerace-2.png",
-        "/case-studies/Ecomerace-3.png",
-        "/case-studies/Ecomerace-4.png",
       ],
       category: "Digital Transformation",
       client: "Global Retail Corp",
@@ -777,16 +773,16 @@ export const caseStudies = [
       }
     },
     {
-      id: 21,
+      id: 29,
       title: "Timesheet Management System",
       description: "Building an efficient timesheet and project tracking solution",
       image: "/case-studies/timesheet/Pening Timesheet.png",
       detail_images: [
         "/case-studies/timesheet/Pening Timesheet.png",
-        "/case-studies/timesheet/Dashboard.png",
-        "/case-studies/timesheet/Reports.png",
-        "/case-studies/timesheet/Settings.png",
-        "/case-studies/timesheet/Profile.png",
+        "/case-studies/timesheet/Draft Timesheet.png",
+        "/case-studies/timesheet/Edit Timesheet.png",
+        "/case-studies/timesheet/Summary Details.png",
+        "/case-studies/timesheet/Summary Details-1.png",
       ],
       category: "Project Management",
       client: "Project Solutions Inc",
