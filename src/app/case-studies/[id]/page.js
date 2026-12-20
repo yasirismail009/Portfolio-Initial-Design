@@ -15,7 +15,12 @@ export async function generateMetadata({ params }) {
   const { id } = await params;
   const c = find(id);
   if (!c) return { title: "Case study not found" };
-  return { title: `${c.title} | Muhammad Yasir Ismail`, description: c.description };
+  return {
+    title: `${c.title} — Case study`,
+    description: c.description,
+    alternates: { canonical: `/case-studies/${c.id}` },
+    openGraph: { type: "article", title: c.title, description: c.description, url: `/case-studies/${c.id}`, images: c.image ? [c.image] : undefined },
+  };
 }
 
 export default async function CaseStudyPage({ params }) {

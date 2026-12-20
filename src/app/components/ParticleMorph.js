@@ -118,7 +118,7 @@ const ParticleMorph = forwardRef(function ParticleMorph({ className }, ref) {
       x.fillStyle = gr; x.fillRect(0, 0, 32, 32);
       return s;
     };
-    const SPR = [sprite(34, 211, 238), sprite(139, 92, 246), sprite(244, 114, 182)];
+    const SPR = [sprite(91,141,239), sprite(127,155,214), sprite(199,210,230)];
 
     const resize = () => {
       dpr = Math.min(devicePixelRatio, 2);

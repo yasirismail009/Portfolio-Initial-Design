@@ -23,7 +23,7 @@ export const experience = [
     start: 2023.0,
     end: null,
     label: "Jan 2023 – Present · Remote",
-    color: "#a78bfa",
+    color: "#7f9bd6",
     points: [
       "Built Kampalo, an AI marketing companion, and its MCP server",
       "LangGraph supervisor agents for anomaly detection (LMNTRIX XDR) and audit intelligence",
@@ -38,7 +38,7 @@ export const experience = [
     start: 2021.08,
     end: 2022.96,
     label: "Feb 2021 – Dec 2022 · Lahore",
-    color: "#22d3ee",
+    color: "#5b8def",
     points: [
       "Designed Kafka-based microservices and event-driven systems",
       "Built REST and GraphQL APIs for billing, notifications and audit logging",
@@ -50,7 +50,7 @@ export const experience = [
     start: 2019.33,
     end: 2021.12,
     label: "May 2019 – Feb 2021",
-    color: "#f472b6",
+    color: "#c7d2e6",
     points: [
       "Real-time threat intelligence dashboards in React",
       "Reusable UI component libraries and third-party API integrations",
@@ -170,11 +170,11 @@ export function domainOf(c) {
 }
 
 export const DOMAIN_COLORS = {
-  "AI & ML": "#22d3ee",
-  "Security & Risk": "#8b5cf6",
-  "Data & Analytics": "#f472b6",
-  EdTech: "#34d399",
-  "Web & Product": "#fbbf24",
+  "AI & ML": "#5b8def",
+  "Security & Risk": "#7d87c9",
+  "Data & Analytics": "#4fa3a5",
+  EdTech: "#3fb68b",
+  "Web & Product": "#c99a50",
   "Enterprise SaaS": "#64748b",
 };
 

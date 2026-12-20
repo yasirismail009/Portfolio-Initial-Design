@@ -5,7 +5,8 @@ import { experience, techCounts, domainCounts, isAI } from "../data/profile";
 
 const NOW = 2026.96;
 const TABS = ["Tech stack", "Project domains", "Career timeline"];
-const BAR_COLORS = ["#22d3ee", "#38bdf8", "#60a5fa", "#818cf8", "#8b5cf6", "#a78bfa", "#c084fc", "#e879f9", "#f472b6", "#fb7185"];
+// one hue, fading with rank: length already encodes the order
+const BAR_COLORS = Array.from({ length: 10 }, (_, i) => `rgba(91,141,239,${(1 - i * 0.06).toFixed(2)})`);
 
 function ProjectList({ projects }) {
   return (
@@ -70,7 +71,7 @@ export default function InsightsSection() {
           const y = T + i * row;
           return (
             <g key={t.name}>
-              <text x={L - 12} y={y + 19} textAnchor="end" fill={i === selTech ? "#e9ecf5" : "#8a91a8"} fontSize="12" fontFamily="var(--mono)">{t.name}</text>
+              <text x={L - 12} y={y + 19} textAnchor="end" fill={i === selTech ? "#e6e8ec" : "#8b93a1"} fontSize="12" fontFamily="var(--mono)">{t.name}</text>
               <rect
                 className={`hbar ${i === selTech ? "sel" : ""}`} x={L} y={y + 5} height={20} width={Math.max(4, X(t.count))} rx={6}
                 fill={BAR_COLORS[i]} style={{ transitionDelay: `${i * 0.07}s` }}
@@ -78,7 +79,7 @@ export default function InsightsSection() {
                 onMouseMove={(e) => showTip(e, t.name, [["Projects", t.count], ["Share", Math.round((t.count / total) * 100) + "%"]])}
                 onMouseLeave={hideTip}
               />
-              <text x={L + X(t.count) + 8} y={y + 19} fill="#e9ecf5" fontSize="11" fontFamily="var(--mono)" style={{ opacity: go ? 1 : 0, transition: `opacity .4s ${0.6 + i * 0.07}s` }}>{t.count}</text>
+              <text x={L + X(t.count) + 8} y={y + 19} fill="#e6e8ec" fontSize="11" fontFamily="var(--mono)" style={{ opacity: go ? 1 : 0, transition: `opacity .4s ${0.6 + i * 0.07}s` }}>{t.count}</text>
             </g>
           );
         })}
@@ -110,13 +111,13 @@ export default function InsightsSection() {
             );
           })}
         </g>
-        <text x={cx} y={cy + 4} textAnchor="middle" fill="#e9ecf5" fontSize="40" fontWeight="800">{domains[selDom].value}</text>
-        <text x={cx} y={cy + 26} textAnchor="middle" fill="#8a91a8" fontSize="11" fontFamily="var(--mono)">{domains[selDom].name}</text>
+        <text x={cx} y={cy + 4} textAnchor="middle" fill="#e6e8ec" fontSize="40" fontWeight="800">{domains[selDom].value}</text>
+        <text x={cx} y={cy + 26} textAnchor="middle" fill="#8b93a1" fontSize="11" fontFamily="var(--mono)">{domains[selDom].name}</text>
         {domains.map((d, i) => (
           <g key={d.name} className="lg" onClick={() => setSelDom(i)} opacity={i === selDom ? 1 : 0.65}>
             <rect x={340} y={40 + i * 42} width={14} height={14} rx={4} fill={d.color} />
-            <text x={364} y={52 + i * 42} fill="#e9ecf5" fontSize="14">{d.name}</text>
-            <text x={364} y={68 + i * 42} fill="#8a91a8" fontSize="11" fontFamily="var(--mono)">{d.value} projects · {Math.round((d.value / total) * 100)}%</text>
+            <text x={364} y={52 + i * 42} fill="#e6e8ec" fontSize="14">{d.name}</text>
+            <text x={364} y={68 + i * 42} fill="#8b93a1" fontSize="11" fontFamily="var(--mono)">{d.value} projects · {Math.round((d.value / total) * 100)}%</text>
           </g>
         ))}
       </svg>
@@ -136,13 +137,13 @@ export default function InsightsSection() {
           {Array.from({ length: y1 - y0 + 1 }, (_, i) => <text key={i} x={X(y0 + i)} y={T - 12} textAnchor="middle">{y0 + i}</text>)}
         </g>
         <line className="now" x1={X(NOW)} x2={X(NOW)} y1={T - 6} y2={T + experience.length * row} />
-        <text x={X(NOW)} y={T + experience.length * row + 8} textAnchor="middle" fill="#f472b6" fontSize="10" fontFamily="var(--mono)">now</text>
+        <text x={X(NOW)} y={T + experience.length * row + 8} textAnchor="middle" fill="#c7d2e6" fontSize="10" fontFamily="var(--mono)">now</text>
         {experience.map((j, i) => {
           const y = T + i * row + 10, x = X(j.start), w = X(j.end ?? NOW) - x;
           return (
             <g key={j.company}>
-              <text x={L - 12} y={y + 15} textAnchor="end" fill={i === selJob ? "#e9ecf5" : "#8a91a8"} fontSize="13" fontWeight="600">{j.company}</text>
-              <text x={L - 12} y={y + 31} textAnchor="end" fill="#8a91a8" fontSize="10" fontFamily="var(--mono)">{j.role.split(" — ")[0]}</text>
+              <text x={L - 12} y={y + 15} textAnchor="end" fill={i === selJob ? "#e6e8ec" : "#8b93a1"} fontSize="13" fontWeight="600">{j.company}</text>
+              <text x={L - 12} y={y + 31} textAnchor="end" fill="#8b93a1" fontSize="10" fontFamily="var(--mono)">{j.role.split(" — ")[0]}</text>
               <rect
                 className={`gbar ${i === selJob ? "sel" : ""}`} x={x} y={y} width={Math.max(8, w)} height={30} rx={8} fill={j.color}
                 style={{ transitionDelay: `${i * 0.15}s` }}

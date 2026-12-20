@@ -151,7 +151,7 @@ export default function AgentConsole({ autoStart }) {
       </div>
       <svg className="graph" viewBox="0 0 400 250" role="img" aria-label="Animated multi-agent graph">
         <defs>
-          <linearGradient id="eg" x1="0" x2="1"><stop offset="0" stopColor="#22d3ee" /><stop offset="1" stopColor="#8b5cf6" /></linearGradient>
+          <linearGradient id="eg" x1="0" x2="1"><stop offset="0" stopColor="#5b8def" /><stop offset="1" stopColor="#8fa3c8" /></linearGradient>
         </defs>
         {SPOKES.map((k) => (
           <path key={k} ref={(el) => (pathRefs.current[k] = el)} d={edgePath(k)} className={`edge ${flow[k] ? "flow" : ""}`} />

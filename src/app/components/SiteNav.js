@@ -21,7 +21,7 @@ export default function SiteNav() {
 
   return (
     <nav className={`nav ${scrolled ? "scrolled" : ""}`}>
-      <Link href="/" className="brand"><i>MY</i>YASIR.AI</Link>
+      <Link href="/" className="brand" aria-label="Muhammad Yasir Ismail, home"><i>MY</i><span>Muhammad Yasir Ismail<small>Applied AI Engineer</small></span></Link>
       <ul>
         {LINKS.map(([label, href]) => (
           <li key={href}><Link href={href}>{label}</Link></li>
