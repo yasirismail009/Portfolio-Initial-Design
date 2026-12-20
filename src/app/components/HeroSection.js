@@ -128,6 +128,7 @@ export default function HeroSection() {
         <div className="hero-cta">
           <a className="btn btn-primary magnetic" href="#contact">Work with me →</a>
           <a className="btn btn-ghost magnetic" href="#agent">▶ Watch an agent work</a>
+          <a className="btn btn-ghost magnetic" href={profile.cv} download data-cursor="download">↓ Download CV</a>
         </div>
       </motion.div>
 

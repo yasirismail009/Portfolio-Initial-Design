@@ -12,6 +12,7 @@ export const profile = {
   linkedin: "https://www.linkedin.com/in/muhammad-yasir-ismail-b77682250/",
   github: "https://github.com/yasirismail009",
   kampalo: "https://kampalo.com/",
+  cv: "/Muhammad-Yasir-Ismail-CV.pdf",
 };
 
 /** Dated roles, used by the career timeline chart. */

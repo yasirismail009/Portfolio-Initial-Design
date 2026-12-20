@@ -24,6 +24,7 @@ export default function ContactSection() {
           <a className="btn btn-primary" href={`mailto:${profile.email}?subject=Project%20enquiry`}>Email me →</a>
           <button className="btn btn-ghost" onClick={copy}>{copied ? "✓ Copied" : profile.email}</button>
           <a className="btn btn-ghost" href={profile.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          <a className="btn btn-ghost" href={profile.cv} download>↓ Download CV</a>
         </div>
       </div>
     </section>

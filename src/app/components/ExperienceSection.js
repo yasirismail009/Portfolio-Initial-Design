@@ -28,7 +28,10 @@ export default function ExperienceSection() {
               Click a role to expand it.
             </p>
           </div>
-          <a className="btn btn-ghost magnetic rv d2" href={profile.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          <div className="hero-cta rv d2" style={{ margin: 0 }}>
+            <a className="btn btn-primary magnetic" href={profile.cv} download>↓ Download CV</a>
+            <a className="btn btn-ghost magnetic" href={profile.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          </div>
         </div>
 
         <div className="exp-list" ref={list}>
