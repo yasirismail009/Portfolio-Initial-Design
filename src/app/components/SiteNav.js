@@ -4,6 +4,7 @@ import Link from "next/link";
 
 const LINKS = [
   ["Agent demo", "/#agent"],
+  ["Capabilities", "/#capabilities"],
   ["Experience", "/#experience"],
   ["AI work", "/#ai-work"],
   ["Insights", "/#insights"],

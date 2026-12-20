@@ -2,6 +2,7 @@ import HeroSection from "./components/HeroSection";
 import StatsSection from "./components/StatsSection";
 import AgentSection from "./components/AgentSection";
 import ExperienceSection from "./components/ExperienceSection";
+import CapabilitiesSection from "./components/CapabilitiesSection";
 import AIShowcase from "./components/AIShowcase";
 import ProcessSection from "./components/ProcessSection";
 import InsightsSection from "./components/InsightsSection";
@@ -17,6 +18,7 @@ export default function Home() {
       <HeroSection />
       <StatsSection />
       <AgentSection />
+      <CapabilitiesSection />
       <ExperienceSection />
       <AIShowcase />
       <ProcessSection />
